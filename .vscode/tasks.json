@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Streamlit App",
+            "type": "shell",
+            "command": "if (!(Test-Path 'venv')) { python -m venv venv }; .\\venv\\Scripts\\activate; pip install -r requirements.txt; streamlit run app.py",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            }
+        }
+    ]
+}
